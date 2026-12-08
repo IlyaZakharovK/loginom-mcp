@@ -1,0 +1,72 @@
+Группа,Компонент Loginom,Идентификатор палитры,Тип в package_inspect,Создан и сохранён
+Импорт,1С Запрос,1cv8queryimport,TBG1Cv8QueryImport,Да
+Импорт,База данных,dbimport,TBGDBImport,Да
+Импорт,Текстовый файл,importtextfile,TBGImportTextFile,Да
+Импорт,Deductor Warehouse,ddwimport,TBGDWExtract,Да
+Импорт,Excel файл,importexcelfile,TBGImportExcelFileEngine,Да
+Импорт,Loginom Data файл,importnative,TBGImportNative,Да
+Импорт,XML файл,importxml,TBGImportXML,Да
+Трансформация,Группировка,groupdata,TBGGroupDataEngine,Да
+Трансформация,Дата и время,datereform,TBGDateReformEngine,Да
+Трансформация,Дополнение данных,enrichdata,TBGEnrichDataEngine,Да
+Трансформация,Замена,replacecolumns,TBGCustomModelComponentEngine,Да
+Трансформация,Калькулятор,calcdata,TBGCalcData,Да
+Трансформация,Кросс-таблица,crosstab,TBGCrossTabEngine,Да
+Трансформация,Объединение,uniondata,TBGUnionDataEngine,Да
+Трансформация,Параметры полей,reformcolumns,TBGReformColumnsEngine,Да
+Трансформация,Разгруппировка,ungroupdata,TBGUngroupDataEngine,Да
+Трансформация,Свертка столбцов,columnflipping,TBGColumnFlippingEngine,Да
+Трансформация,Скользящее окно,slidingwindow,TBGSlidingWindowEngine,Да
+Трансформация,Слияние,joindata,TBGJoinDataEngine,Да
+Трансформация,Соединение,coluniondata,TBGColUnionDataEngine,Да
+Трансформация,Сортировка,sorting,TBGSortingEngine,Да
+Трансформация,Фильтр строк,filterdata,TBGFilterDataEngine,Да
+Управление,Выполнение узла,execnode,,Да
+Управление,Подмодель,modelgeneric,TBGModelGenericComponentEngine,Да
+Управление,Узел-ссылка,referencenode,TBGReferenceNodeComponentEngine,Да
+Управление,Условие,condition,TBGConditionComponentEngine,Да
+Управление,Цикл,loop,,Да
+Исследование,Автокорреляция,autocorrelation,TBGAutoCorrelationEngine,Да
+Исследование,Дубликаты и противоречия,duplicates,TBGDuplicatesEngine,Да
+Исследование,Корреляционный анализ,corranalysis,TBGCorrAnalysisEngine,Да
+Исследование,Факторный анализ,factoranalysis,TBGFactorAnalysisEngine,Да
+Предобработка,Заполнение пропусков,datarecovery,TBGDataRecoveryEngine,Да
+Предобработка,Квантование,binning,TBGBinningEngine,Да
+Предобработка,Конечные классы,coarseclasses,TBGCoarseClassesEngine,Да
+Предобработка,Разбиение на множества,partition,TBGPartitionEngine,Да
+Предобработка,Редактирование выбросов,elimoutlier,TBGElimOutlierEngine,Да
+Предобработка,Сглаживание,smoothing,TBGCustomModelComponentEngine,Да
+Предобработка,Сэмплинг,sampling,TBGSamplingEngine,Да
+Data Mining,Ассоциативные правила,assnrules,TBGAssnRulesEngine,Да
+Data Mining,Кластеризация,clusterization,TBGClusterizationEngine,Да
+Data Mining,Кластеризация транзакций,clope,TBGClopeEngine,Да
+Data Mining,Линейная регрессия,linregression,TBGLinRegressionEngine,Да
+Data Mining,Логистическая регрессия,logregression,TBGLogRegressionEngine,Да
+Data Mining,Нейросеть (классификация),classifierneuralnet,TBGClassifierNeuralNetEngine,Да
+Data Mining,Нейросеть (регрессия),regressionneuralnet,TBGRegressionNeuralNetEngine,Да
+Data Mining,Самоорганизующаяся сеть,sonn,TBGSONNEngine,Да
+Data Mining,ARIMAX,forecast,TBGForecastEngine,Да
+Data Mining,EM Кластеризация,em,TBGEMEngine,Да
+Программирование,JavaScript,javascript,TBGJavaScriptEngine,Да
+Программирование,Python,python,TBGPythonEngine,Да
+Переменные,Замена (переменные),replacevariables,TBGCustomModelComponentEngine,Да
+Переменные,Калькулятор (переменные),calcvariables,TBGCalcVariables,Да
+Переменные,Переменные в таблицу,variablestodata,TBGVariablesToDataEngine,Да
+Переменные,Соединение (переменные),unionvariables,TBGCustomModelComponentEngine,Да
+Переменные,Таблица в переменные,datatovariables,TBGCustomModelComponentEngine,Да
+Дерево данных,Дерево в таблицу,treetodata,TBGTreeToDataEngine,Да
+Дерево данных,Дерево в JSON,treetojson,TBGTreeToJSONEngine,Да
+Дерево данных,Калькулятор (дерево),calctree,TBGCalcTree,Да
+Дерево данных,Объединение (дерево),uniontree,TBGUnionTreeEngine,Да
+Дерево данных,Слияние (дерево),jointree,TBGJoinTreeEngine,Да
+Дерево данных,Таблица в дерево,datatotree,TBGDataToTreeEngine,Да
+Дерево данных,JSON в дерево,jsontotree,TBGJSONToTreeEngine,Да
+Интеграция,Выполнение программы,execcmd,TBGExecCmdEngine,Да
+Интеграция,REST-запрос,restclient,TBGRESTClient,Да
+Интеграция,SQL-скрипт,sqlscript,TBGSQLScriptEngine,Да
+Экспорт,База данных,dbexport,TBGDBExport,Да
+Экспорт,Текстовый файл,exporttextfile,TBGExportTextFile,Да
+Экспорт,Deductor Warehouse,ddwexport,TBGDWLoad,Да
+Экспорт,Excel файл,exportexcelfile,TBGExportExcelFile,Да
+Экспорт,Loginom Data файл,exportnative,TBGExportNative,Да
+Экспорт,XML файл,exportxml,TBGExportXML,Да
